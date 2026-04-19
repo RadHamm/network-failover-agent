@@ -1,0 +1,88 @@
+PHASE        : HEALTHY 
+ACTIVE PATH  : PRIMARY
+PRIMARY       : 459.17130016426717 ms (25)
+BACKUP       : 80 ms (75)
+HEALTH SCORE : 25 / 100 
+TCP OK       : PRIMARY=True, BACKUP=True
+ANOMALY      : PRIMARY=False (0.00), BACKUP=False (0.00)
+DECISION     : Initialization
+PHASE        : HEALTHY 
+ACTIVE PATH  : BACKUP
+PRIMARY       : 446.4771239243659 ms (25)
+BACKUP       : 80 ms (75)
+HEALTH SCORE : 75 / 100 
+TCP OK       : PRIMARY=True, BACKUP=True
+ANOMALY      : PRIMARY=False (0.00), BACKUP=False (0.00)
+DECISION     : Hard failure (count: 2)
+PHASE        : HEALTHY 
+ACTIVE PATH  : BACKUP
+PRIMARY       : 394.3436271790964 ms (25)
+BACKUP       : 80 ms (75)
+HEALTH SCORE : 75 / 100 
+TCP OK       : PRIMARY=True, BACKUP=True
+ANOMALY      : PRIMARY=False (0.00), BACKUP=False (0.00)
+DECISION     : Hard failure (count: 2)
+PHASE        : DEGRADED 
+ACTIVE PATH  : BACKUP
+PRIMARY       : 770.7862123539563 ms (25)
+BACKUP       : 80 ms (75)
+HEALTH SCORE : 75 / 100 
+TCP OK       : PRIMARY=True, BACKUP=True
+ANOMALY      : PRIMARY=True (1.00), BACKUP=False (0.00)
+DECISION     : Hard failure (count: 2)
+PHASE        : DEGRADED 
+ACTIVE PATH  : BACKUP
+PRIMARY       : 1030.2900689928567 ms (25)
+BACKUP       : 80 ms (75)
+HEALTH SCORE : 75 / 100 
+TCP OK       : PRIMARY=True, BACKUP=True
+ANOMALY      : PRIMARY=True (0.75), BACKUP=False (0.00)
+DECISION     : Hard failure (count: 2)
+PHASE        : DEGRADED 
+ACTIVE PATH  : BACKUP
+PRIMARY       : 939.7377365113821 ms (25)
+BACKUP       : 80 ms (75)
+HEALTH SCORE : 75 / 100 
+TCP OK       : PRIMARY=True, BACKUP=True
+ANOMALY      : PRIMARY=False (0.29), BACKUP=False (0.00)
+DECISION     : Hard failure (count: 2)
+PHASE        : FAILED 
+ACTIVE PATH  : BACKUP
+PRIMARY       : None ms (0)
+BACKUP       : 80 ms (75)
+HEALTH SCORE : 75 / 100 
+TCP OK       : PRIMARY=True, BACKUP=True
+ANOMALY      : PRIMARY=True (1.00), BACKUP=False (0.00)
+DECISION     : Hard failure (count: 2)
+PHASE        : FAILED 
+ACTIVE PATH  : BACKUP
+PRIMARY       : None ms (0)
+BACKUP       : 80 ms (75)
+HEALTH SCORE : 75 / 100 
+TCP OK       : PRIMARY=True, BACKUP=True
+ANOMALY      : PRIMARY=True (1.00), BACKUP=False (0.00)
+DECISION     : Hard failure (count: 2)
+PHASE        : FAILED 
+ACTIVE PATH  : BACKUP
+PRIMARY       : None ms (0)
+BACKUP       : 80 ms (75)
+HEALTH SCORE : 75 / 100 
+TCP OK       : PRIMARY=True, BACKUP=True
+ANOMALY      : PRIMARY=True (1.00), BACKUP=False (0.00)
+DECISION     : Hard failure (count: 2)
+PHASE        : RECOVERING 
+ACTIVE PATH  : BACKUP
+PRIMARY       : 589.4320597808861 ms (25)
+BACKUP       : 80 ms (75)
+HEALTH SCORE : 75 / 100 
+TCP OK       : PRIMARY=True, BACKUP=True
+ANOMALY      : PRIMARY=False (0.08), BACKUP=False (0.00)
+DECISION     : Hard failure (count: 2)
+PHASE        : RECOVERING 
+ACTIVE PATH  : BACKUP
+PRIMARY       : 514.9465874345514 ms (25)
+BACKUP       : 80 ms (75)
+HEALTH SCORE : 75 / 100 
+TCP OK       : PRIMARY=True, BACKUP=True
+ANOMALY      : PRIMARY=False (0.14), BACKUP=False (0.00)
+DECISION     : Hard failure (count: 2)
